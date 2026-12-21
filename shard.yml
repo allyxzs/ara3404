@@ -1,0 +1,10 @@
+name: ara3404
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Tomatoes Care Coach — plans a gentle care routine for tomato plants: sessions, minutes per plant and review time (ARA 3404, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3404:
+    main: src/main.cr
